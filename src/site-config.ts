@@ -1,5 +1,6 @@
 // Single-event RSVP link — powers hero, nav, and homepage Join CTAs.
-export const lumaUrl = 'https://luma.com/sg6my481';
+// Empty while the next event is unscheduled (holiday break).
+export const lumaUrl = '';
 
 // Luma calendar embed src — powers the /events page.
 // Set once a Luma Calendar exists, e.g. "https://lu.ma/embed/calendar/<id>/events".
