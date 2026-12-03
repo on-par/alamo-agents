@@ -260,7 +260,8 @@ nav.nav a.nav-cta:hover {
   transform: translateY(-6px) rotate(-45deg);
 }
 
-@media (max-width: 720px) {
+/* Hamburger up to 960px: the desktop nav (four links + Give a talk) needs ~940px to fit. */
+@media (max-width: 960px) {
   header .mark .sub {
     display: none;
   }
