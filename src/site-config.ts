@@ -18,3 +18,9 @@ export const nightOneRecapUrl = 'https://patrickarobinson.com/blog/software-fact
 
 export const nightTwoTalkUrl = 'https://youtu.be/Kh_UD4lzs6s';
 export const nightTwoRecapUrl = 'https://patrickarobinson.com/blog/agents-that-live-with-you/';
+
+// DEVSA "Give a talk" form — powers the nav, homepage Join, and /events CTAs.
+export const speakUrl = 'https://www.devsa.community/buildingtogether/alamo-agents#speak';
+
+// DEVSA community site — powers the footer credit logo.
+export const devsaUrl = 'https://www.devsa.community/';

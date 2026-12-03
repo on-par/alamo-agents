@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
-import { lumaUrl } from '../site-config';
+import { lumaUrl, speakUrl } from '../site-config';
 import heroArch from '../assets/hero-arch.png';
 
 const pillars = [
@@ -124,6 +124,9 @@ const pillars = [
               </a>
               <a class="btn" href="/contact">
                 Get in touch
+              </a>
+              <a class="btn" href={speakUrl} target="_blank" rel="noopener">
+                Give a talk
               </a>
             </div>
           </div>

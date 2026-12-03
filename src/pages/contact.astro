@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { contactEmail } from '../site-config';
+import { contactEmail, speakUrl } from '../site-config';
 ---
 
 <Layout
@@ -15,6 +15,11 @@ import { contactEmail } from '../site-config';
         Questions about the meetup, want to demo, or interested in sponsoring or hosting a
         gathering? Reach out directly.
       </p>
+      <div class="hero-actions">
+        <a class="btn" href={speakUrl} target="_blank" rel="noopener">
+          Give a talk
+        </a>
+      </div>
     </div>
   </section>
 
