@@ -673,53 +673,67 @@ section h2 {
 /* Footer */
 
 footer.foot {
-  padding: 56px 0 30px;
+  padding: 48px 0 28px;
 }
 
-footer.foot .foot-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 24px;
+footer.foot .foot-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) auto minmax(16rem, 0.9fr);
+  column-gap: 64px;
+  row-gap: 32px;
+  align-items: start;
+}
+
+footer.foot .foot-brand {
+  min-width: 0;
 }
 
 footer.foot .foot-mark {
   display: flex;
   align-items: center;
   gap: 9px;
-  margin-bottom: 14px;
 }
 
 footer.foot .foot-mark .mark-icon {
+  display: block;
   height: 20px;
+  width: auto;
 }
 
 footer.foot .foot-mark .mark-text {
+  font-family: var(--font-serif);
   font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
 }
 
-footer.foot .foot-top p {
-  max-width: 40ch;
-  margin: 0;
+footer.foot .foot-tagline {
+  max-width: 36ch;
+  margin: 10px 0 0;
   color: var(--ink-soft);
 }
 
 footer.foot .foot-social {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  align-self: flex-start;
+  gap: 8px;
+  margin-top: 16px;
   color: var(--ivory);
   text-decoration: none;
-  line-height: 0;
+  line-height: 1;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   transition: color 0.2s var(--ease);
 }
 
 footer.foot .foot-social svg {
   display: block;
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
 }
 
 footer.foot .foot-social:hover,
@@ -733,26 +747,50 @@ footer.foot .foot-social:focus-visible {
   border-radius: 2px;
 }
 
-@media (max-width: 720px) {
-  footer.foot .foot-top {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+footer.foot .foot-nav {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 10px;
+  padding-top: 2px;
 }
 
-/* DEVSA credit: clear space around the mark equals its rendered height (32px). */
+footer.foot .foot-nav a {
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  transition: color 0.2s var(--ease);
+}
+
+footer.foot .foot-nav a:hover {
+  color: var(--ink);
+}
+
+footer.foot .foot-nav a:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* DEVSA credit.
+   Clear space around the mark equals its rendered height (32px) on all sides.
+   Nothing (text, icons, rules, the other columns) may enter that box.
+   Never set the word "DEVSA" as a label beside the mark.
+   Do not put the YouTube link in this column. */
 footer.foot .foot-credit {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  margin-top: 16px;
-  text-align: center;
+  align-items: flex-end;
+  text-align: right;
 }
 
 footer.foot .foot-devsa {
   display: inline-block;
-  padding: 32px;
   line-height: 0;
+  width: max-content;
 }
 
 footer.foot .foot-devsa img {
@@ -763,22 +801,52 @@ footer.foot .foot-devsa img {
 
 footer.foot .foot-devsa:focus-visible {
   outline: 2px solid var(--brass);
-  outline-offset: -2px;
+  outline-offset: 4px;
   border-radius: 2px;
 }
 
 footer.foot .foot-credit p {
   margin: 0;
+  padding-top: 32px;
+  max-width: none;
   font-size: 0.85rem;
   color: var(--ink-soft);
+  text-align: right;
+}
+
+footer.foot .foot-credit p .nobr {
+  white-space: nowrap;
 }
 
 footer.foot .foot-bottom {
-  margin-top: 40px;
-  padding-top: 22px;
+  margin-top: 32px;
+  padding-top: 20px;
   border-top: 1px solid var(--line);
   font-size: 0.8rem;
   color: var(--ink-faint);
+}
+
+@media (max-width: 720px) {
+  footer.foot .foot-main {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
+  }
+
+  footer.foot .foot-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+    padding-top: 0;
+  }
+
+  footer.foot .foot-credit {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  footer.foot .foot-credit p {
+    text-align: left;
+  }
 }
 
 /* Home closing CTA */
