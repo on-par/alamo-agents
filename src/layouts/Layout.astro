@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import { Image } from 'astro:assets';
 import archMark from '../assets/arch-mark.png';
-import { lumaUrl, youtubeUrl } from '../site-config';
+import { devsaUrl, lumaUrl, speakUrl, youtubeUrl } from '../site-config';
 
 const { title, description, ogDescription = description } = Astro.props;
 
@@ -55,6 +55,9 @@ const nav = [
         </button>
         <nav class="nav" id="primary-nav" aria-label="Primary">
           {nav.map((item) => <a href={item.href}>{item.label}</a>)}
+          <a class={lumaUrl ? undefined : 'nav-cta'} href={speakUrl} target="_blank" rel="noopener">
+            Give a talk
+          </a>
           {
             lumaUrl && (
               <a class="nav-cta" href={lumaUrl}>
@@ -94,6 +97,12 @@ const nav = [
               ></path>
             </svg>
           </a>
+        </div>
+        <div class="foot-credit">
+          <a class="foot-devsa" href={devsaUrl} target="_blank" rel="noopener" aria-label="DEVSA">
+            <img src="/devsa-logo.svg" alt="" height="32" />
+          </a>
+          <p>A community group on the DEVSA channel.</p>
         </div>
         <div class="foot-bottom">© 2026 Alamo Agents. San Antonio, Texas.</div>
       </div>
