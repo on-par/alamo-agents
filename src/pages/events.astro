@@ -1,8 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import NextEventCard from '../components/NextEventCard.astro';
 import {
   lumaCalendarEmbedUrl,
-  lumaUrl,
   nightOneRecapUrl,
   nightOneTalkUrl,
   nightTwoRecapUrl,
@@ -41,22 +41,7 @@ const lumaEmbedSrc = lumaCalendarEmbedUrl
   <section class="next-event">
     <div class="wrap reveal">
       <p class="eyebrow">Up next</p>
-      <div class="event-card">
-        <div class="event-card-main">
-          <h2>January 2027</h2>
-        <dl class="event-meta">
-          <div>
-            <dt>When</dt>
-            <dd>Date coming soon</dd>
-          </div>
-        </dl>
-        </div>
-        <div class="event-card-aside">
-        <p class="lede">
-          Taking a break for the holidays. We're back in January, so watch here for updates.
-        </p>
-        </div>
-      </div>
+      <NextEventCard />
     </div>
   </section>
 
@@ -126,7 +111,7 @@ const lumaEmbedSrc = lumaCalendarEmbedUrl
           <div class="section-intro">
             <p class="eyebrow">All events</p>
             <h2>Calendar</h2>
-            <p class="lede">Every upcoming Alamo Agents event, from our Luma calendar.</p>
+            <p class="lede">Alamo Agents events on Luma. RSVP for the January 19 talk is on DreamWeek.</p>
           </div>
           <div class="luma-embed" id="luma-embed">
             <div class="luma-embed-frame">
@@ -148,13 +133,11 @@ const lumaEmbedSrc = lumaCalendarEmbedUrl
             <script src="/js/luma-embed.js" is:inline></script>
             <noscript>
               <p class="embed-fallback">
-                Can't see the calendar? <a href={lumaCalendarUrl}>View events on Luma</a>
-                {lumaUrl && <> or <a href={lumaUrl}>RSVP for the next event</a></>}.
+                Can't see the calendar? <a href={lumaCalendarUrl}>View events on Luma</a>.
               </p>
             </noscript>
             <p class="embed-fallback embed-fallback--visible">
               <a href={lumaCalendarUrl}>View calendar on Luma</a>
-              {lumaUrl && <> · <a href={lumaUrl}>RSVP for the next event</a></>}
             </p>
           </div>
           </>

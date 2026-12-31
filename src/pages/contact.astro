@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { contactEmail, speakUrl } from '../site-config';
+import { contactEmail, nextEvent, speakUrl } from '../site-config';
 ---
 
 <Layout
@@ -33,11 +33,18 @@ import { contactEmail, speakUrl } from '../site-config';
         </div>
         <div class="card">
           <h3>Next meetup</h3>
-          <p>Taking a break for the holidays. We're back in January, so watch here for updates.</p>
           <dl class="event-meta">
             <div>
+              <dt>What</dt>
+              <dd>{nextEvent.title}</dd>
+            </div>
+            <div>
               <dt>When</dt>
-              <dd>January 2027 · date coming soon</dd>
+              <dd>{nextEvent.when}</dd>
+            </div>
+            <div>
+              <dt>Where</dt>
+              <dd>{nextEvent.where}</dd>
             </div>
           </dl>
           <a class="btn" href="/events">See events</a>

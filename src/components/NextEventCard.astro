@@ -1,0 +1,37 @@
+---
+import { nextEvent } from '../site-config';
+---
+
+<div class="event-card">
+  <div class="event-card-main">
+    <h2>{nextEvent.title}</h2>
+    <dl class="event-meta">
+      <div>
+        <dt>Speaker</dt>
+        <dd>{nextEvent.speaker}</dd>
+      </div>
+      <div>
+        <dt>When</dt>
+        <dd>{nextEvent.when}</dd>
+      </div>
+      <div>
+        <dt>Where</dt>
+        <dd>{nextEvent.where}</dd>
+      </div>
+      <div>
+        <dt>Host</dt>
+        <dd>{nextEvent.host}</dd>
+      </div>
+      <div>
+        <dt>Cost</dt>
+        <dd>{nextEvent.cost}</dd>
+      </div>
+    </dl>
+  </div>
+  <div class="event-card-aside">
+    <p class="lede">{nextEvent.blurb}</p>
+    <a class="btn btn-solid" href={nextEvent.rsvpUrl} target="_blank" rel="noopener noreferrer">
+      RSVP on DreamWeek
+    </a>
+  </div>
+</div>
