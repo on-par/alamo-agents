@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import { Image } from 'astro:assets';
 import archMark from '../assets/arch-mark.png';
-import { devsaUrl, lumaUrl, speakUrl, youtubeUrl } from '../site-config';
+import { devsaUrl, nextEvent, speakUrl, youtubeUrl } from '../site-config';
 
 const { title, description, ogDescription = description } = Astro.props;
 
@@ -55,16 +55,12 @@ const nav = [
         </button>
         <nav class="nav" id="primary-nav" aria-label="Primary">
           {nav.map((item) => <a href={item.href}>{item.label}</a>)}
-          <a class={lumaUrl ? undefined : 'nav-cta'} href={speakUrl} target="_blank" rel="noopener">
+          <a href={speakUrl} target="_blank" rel="noopener">
             Give a talk
           </a>
-          {
-            lumaUrl && (
-              <a class="nav-cta" href={lumaUrl}>
-                RSVP
-              </a>
-            )
-          }
+          <a class="nav-cta" href={nextEvent.rsvpUrl} target="_blank" rel="noopener noreferrer">
+            RSVP
+          </a>
         </nav>
       </div>
     </header>

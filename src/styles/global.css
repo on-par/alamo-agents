@@ -260,8 +260,8 @@ nav.nav a.nav-cta:hover {
   transform: translateY(-6px) rotate(-45deg);
 }
 
-/* Hamburger up to 960px: the desktop nav (four links + Give a talk) needs ~940px to fit. */
-@media (max-width: 960px) {
+/* Hamburger up to 1020px: the desktop nav (five links + RSVP) needs ~1000px to fit. */
+@media (max-width: 1020px) {
   header .mark .sub {
     display: none;
   }
@@ -576,7 +576,7 @@ section h2 {
 .event-card {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 8px 64px;
+  gap: 24px 64px;
   align-items: center;
   padding: clamp(28px, 4vw, 48px);
   border-radius: var(--radius-lg);
@@ -654,6 +654,7 @@ section h2 {
 
 .event-card h2 {
   margin-bottom: 0;
+  line-height: 1.2;
 }
 
 .next-event .event-card h2 {
